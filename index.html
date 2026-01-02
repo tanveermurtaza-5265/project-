@@ -1,0 +1,122 @@
+<!DOCTYPE html>         
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendence Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="mainContent" style="display:none;"> <div class="container">
+            <h2>🎓 Attendence Management System</h2>
+            
+            <form id="attendanceForm">
+                <div class="grid-container">
+                    <div class="input-group">
+                        <label>Student Name</label>
+                        <input type="text" id="studentName" placeholder="Full Name" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Ag Number</label>
+                        <input type="text" id="agNumber" placeholder="2024-ag-xxxx" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Subject</label>
+                        <select id="subject" required>
+                            <option value="">Select Subject</option>
+                            <option value="CS-407">CS-407</option>
+                            <option value="MATH-401">MATH-401</option>
+                            <option value="EDU-301">EDU-301</option>
+                            <option value="BBA-403">BBA-403</option>
+                            <option value="IS-301">IS-301</option>
+                            <option value="SE-405">SE-405</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>University</label>
+                        <select id="university" required>
+                            <option value="University of Agriculture Faisalabad">University of Agriculture Faisalabad</option>
+                            <option value="University of Faisalabad">University of Faisalabad</option>
+                            <option value="GC University Faisalabad">GC University Faisalabad</option>
+                            <option value="Virtual University">Virtual University</option>
+                            <option value="Punjab University">Punjab University</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Department</label>
+                        <select id="department" required>
+                            <option value="Computer Science">Computer Science</option>
+                            <option value="DVM">DVM</option>
+                            <option value="Pharmacy">Pharmacy</option>
+                            <option value="Software Engineering">Software Engineering</option>
+                            <option value="Agriculture">Agriculture</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Semester</label>
+                        <select id="semester" required>
+                            <option value="1st">1st Semester</option>
+                            <option value="2nd">2nd Semester</option>
+                            <option value="3rd">3rd Semester</option>
+                            <option value="4th">4th Semester</option>
+                            <option value="5th">5th Semester</option>
+                            <option value="6th">6th Semester</option>
+                            <option value="7th">7th Semester</option>
+                            <option value="8th">8th Semester</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Section</label>
+                        <select id="section" required>
+                            <option value="M1">M1</option>
+                            <option value="M2">M2</option>
+                            <option value="M3">M3</option>
+                            <option value="M4">M4</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Attendance Status</label>
+                        <div class="radio-container">
+                            <label><input type="radio" name="status" value="Present" checked> Present</label>
+                            <label><input type="radio" name="status" value="Absent"> Absent</label>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Mark Attendance</button>
+            </form>
+
+            <hr>
+
+            <h3>Attendance History</h3>
+            <div class="table-wrapper">
+                <table id="attendanceTable">
+                    <thead>
+                        <tr>
+                            <th>Date & Time</th>
+                            <th>Student Info</th>
+                            <th>Subject</th>
+                            <th>Sem/Sec</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+
+            <div class="center-container">
+                <button id="clearAllBtn" class="clear-btn">🗑️ Clear All Records</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
